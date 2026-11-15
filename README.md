@@ -27,7 +27,7 @@ Where $\sigma_p = \sqrt{w^T \Sigma w}$ is the portfolio volatility derived from 
 
 Simulating asset price paths via Geometric Brownian Motion (GBM) with Cholesky decomposition of the correlation matrix:
 
-$$S_t = S_{t-1} \exp\left((\mu - \frac{\sigma^2}{2})\Delta t + \sigma \sqrt{\Delta t} Z\right)$$
+$$S_t = S_{t-1} \exp\left((\mu - \frac{\sigma^2}{2})\Delta t + \sigma\sqrt{\Delta t}Z\right)$$
 
 ---
 
@@ -37,12 +37,12 @@ $$S_t = S_{t-1} \exp\left((\mu - \frac{\sigma^2}{2})\Delta t + \sigma \sqrt{\Del
 Multi-Asset-Portfolio-VaR-Stress-Testing-Suite/
 ├── .github/
 │   └── workflows/
-│       └── ci.yml         # GitHub Actions automated test workflow
+│       └── ci.yml             # GitHub Actions automated test workflow
 ├── core/
-│   └── risk_engine.py     # Parametric & Monte Carlo VaR engine
+│   └── risk_engine.py         # Parametric & Monte Carlo VaR engine
 ├── tests/
-│   └── test_risk_engine.py# Automated pytest suite
-├── main.py                # Main execution script
-├── repo_auditor.py        # Static AST analysis governance tool
-├── requirements.txt       # Python dependencies
-└── README.md              # System documentation
+│   └── test_risk_engine.py    # Automated pytest suite
+├── main.py                    # Main execution script
+├── repo_auditor.py            # Static AST analysis governance tool
+├── requirements.txt           # Python dependencies
+└── README.md                  # System documentation
