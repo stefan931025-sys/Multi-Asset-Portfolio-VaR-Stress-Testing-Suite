@@ -40,8 +40,11 @@ Multi-Asset-Portfolio-VaR-Stress-Testing-Suite/
 ├── .github/
 │   └── workflows/
 │       └── ci.yml                    # GitHub Actions automated test workflow
+├── core/
+│   ├── risk_engine.py                # Portfolio risk & stress-testing engine
+│   └── var_engine.py                 # Parametric & Monte Carlo VaR module
 ├── src/
-│   └── risk_engine.py                # Parametric & Monte Carlo VaR engine
+│   └── stress_testing.py             # Stress-testing routines
 ├── tests/
 │   └── test_risk_engine.py           # Automated pytest suite
 ├── .gitignore
